@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 120" role="img" aria-label="Notebook spiral binding top strip">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#d6ddea"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9eff8"/>
+      <stop offset="1" stop-color="#d4dceb"/>
+    </linearGradient>
+    <pattern id="coil" width="36" height="48" patternUnits="userSpaceOnUse">
+      <path d="M6 18 C6 8 16 8 16 18 L16 34 C16 44 6 44 6 34" fill="none" stroke="#17181b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M20 18 C20 8 30 8 30 18 L30 34 C30 44 20 44 20 34" fill="none" stroke="#17181b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M4 39 H16" stroke="#0f1013" stroke-width="3" stroke-linecap="round"/>
+      <path d="M20 39 H32" stroke="#0f1013" stroke-width="3" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="120" fill="url(#bg)"/>
+  <rect y="42" width="1600" height="78" fill="url(#paper)"/>
+  <rect y="40" width="1600" height="3" fill="#0f1115" opacity="0.72"/>
+
+  <rect x="0" y="0" width="754" height="48" fill="url(#coil)"/>
+  <rect x="846" y="0" width="754" height="48" fill="url(#coil)"/>
+
+  <path d="M770 0 C780 17 792 24 800 26 C808 24 820 17 830 0" fill="none" stroke="#1a1b1f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M800 0 L800 35" stroke="#15161a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M799 34 C790 41 790 52 800 58 C810 52 810 41 801 34" fill="none" stroke="#15161a" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M0 116 H1600" stroke="#aab3c5" stroke-width="2" opacity="0.6"/>
+</svg>

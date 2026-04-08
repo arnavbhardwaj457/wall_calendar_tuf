@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+:root {
+  --app-bg: #cfd8e4;
+  --text-primary: #1f3346;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--font-body), "Trebuchet MS", sans-serif;
+  background:
+    radial-gradient(1200px 560px at -12% -8%, #ffffff 0%, rgba(255, 255, 255, 0) 68%),
+    radial-gradient(960px 520px at 110% 10%, #c5dbef 0%, rgba(197, 219, 239, 0) 65%),
+    linear-gradient(180deg, #d7dfe9 0%, var(--app-bg) 100%);
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.3) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.3) 1px, transparent 1px);
+  background-size: 34px 34px;
+  opacity: 0.26;
+}
